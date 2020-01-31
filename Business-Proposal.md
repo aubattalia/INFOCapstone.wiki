@@ -1,18 +1,6 @@
-## Department of Information Systems 
-## Projects in Information Systems INFO465
-## Business Case Proposal
-## Proof of Concept
-
-## Robotic Process Automation Workflow 
-## for VDOT’s Strategic Contract System
-## By: 
-Faizan Tariq
-Meredith Lee
-Jessica Lavrinovich
-Daniel Spencer 
-Maida Muminovic
-Sandy Luu
-Justin Petzer
+### Department of Information Systems, Projects in Information Systems, INFO465, Business Case Proposal Proof of Concept for Robotic Process Automation Workflow for VDOT’s Strategic Contract System
+By: 
+Faizan Tariq, Meredith Lee, Jessica Lavrinovich, Daniel Spencer, Maida Muminovic, Sandy Luu and Justin Petzer
 
 4/30/2020
 Spring 2020
