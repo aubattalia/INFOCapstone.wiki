@@ -1,7 +1,7 @@
-### # Department of Information Systems
-### # Projects in Information Systems INFO465
-### # Business Case Proposal
-### # Proof of Concept
+## Department of Information Systems 
+## Projects in Information Systems INFO465
+## Business Case Proposal
+## Proof of Concept
 
 ## Robotic Process Automation Workflow 
 ## for VDOT’s Strategic Contract System
